@@ -1,6 +1,7 @@
 # Hi, I'm wjkba
 
-I design and build web apps end to end, from Figma to payments to the server they run on, and I prefer local-first and self-hosted whenever it fits.  
+I design and build web apps end to end, from Figma to payments to the server they run on.  
+I prefer local-first and self-hosted whenever it fits.  
 Currently deep in **Elixir**, **Phoenix LiveView** and **Ash**.
 
 ## Featured Projects
